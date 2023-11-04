@@ -35,3 +35,15 @@ Level: Advancements Gained
 **Ability Damage** - At this level, a character receives an increase in the level of damage they deal with class abilities, usually with respect to the Ability Score that their damage is dependent on. This is heavily flavored/mechanically different between classes, and it may also be shifted to an earlier level to account for power spikes.
 
 **Expertise** - Class expertise is a modifier that adds a bonus to any action defined as a class action. These actions don't receive bonuses from skill expertise. A class can either be Single, Early, or Late expertise, which affects the timing of their expertise gains which can be shifted around depending on power spikes.
+
+# Hit Points
+
+Class determines your base amount of hit points, as well as the scaling the character receives per level. There are three values to choose from.
+
+```
+High MaxHP = (LVL + 1) * (12 + CON)
+Med  MaxHP = (LVL + 1) * (11 + CON)
+Low  MaxHP = (LVL + 1) * (10 + CON)
+```
+
+Deciding which value a class should use should largely be dependent on its combat patterns and how often it expects to take damage. For instance, a martial class that frequently partakes in close-range combat may be best to take the High pool.
