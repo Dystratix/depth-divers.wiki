@@ -1,22 +1,22 @@
 List of actions that can be performed by any character.
 
-Strike
+### Strike
 Expend 1 action to make an attack with a weapon on a creature within its attack range. You gain a stacking -2 penalty in Multiple-Attack-Penalty (MAP) after each Strike, which resets at the start of your turn. This penalty applies to any action classified as an 'Attack'.
 
-Stride
+### Stride
 Expend 1 action to move up to your movement speed.
 
-Step
+### Step
 Expend 1 action to move 1m without provoking reactions.
 
-Draw
+### Draw
 Expend 1 action to draw an item from your inventory into your hand.
 
-Stow
+### Stow
 Expend 1 action to stow an item from your hand into your inventory.
 
-Swap
+### Swap
 Expend 1 action to Stow an item, then Draw another item.
 
-Drawn Strike
+### Drawn Strike
 Expend 1 action to draw a weapon from your inventory into your hand, then Strike with the weapon. This Strike is made with a -1 penalty.
