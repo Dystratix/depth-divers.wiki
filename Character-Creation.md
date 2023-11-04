@@ -1,6 +1,16 @@
 This page details aspects of character creation.
 
-# ASSOCIATION ROLES
+# Race
+
+Typically any race from any source will be fine as long as...
+* Characters need a consistent source of water and sustenance to survive, usually on short notice.
+* Characters need to breathe clean air.
+* Characters require some type of consistent resting cycle such as sleep and cannot be active all the time.
+* Characters die when they fall off a cliff.
+
+In controlled circumstances a player can bring a _supernatural_ race, that is a race that lacks the necessities of one or more of the above traits. However this is subject to GM approval and in the interest of keeping the spirit of the game, it's **not recommended**.
+
+# Association Roles
 
 All Depth Diver parties are composed and grouped to succeed. The Association requires your expertise in one of these five categories to carry your team's essential functions to success within the dangers of the Depths. As a depth diver, you will commonly be referred to by these roles and not of your "class", which is an entirely separate concern for the Association. Choose below.
 
