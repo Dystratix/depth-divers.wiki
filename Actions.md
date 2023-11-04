@@ -16,7 +16,7 @@ Expend 1 action to draw an item from your inventory into your hand.
 Expend 1 action to stow an item from your hand into your inventory.
 
 ### Swap
-Expend 1 action to Stow an item, then Draw another item.
+Expend 1 action to [Stow](https://github.com/stellarLuminant/depth-divers/wiki/Actions#stow) an item, then [Draw](https://github.com/stellarLuminant/depth-divers/wiki/Actions#draw) another item.
 
 ### Drawn Strike
-Expend 1 action to draw a weapon from your inventory into your hand, then Strike with the weapon. This Strike is made with a -1 penalty.
+Expend 1 action to draw a weapon from your inventory into your hand, then [Strike](https://github.com/stellarLuminant/depth-divers/wiki/Actions#strike) with the weapon. This strike is made with an additional -1 penalty.
