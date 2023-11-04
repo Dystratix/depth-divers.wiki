@@ -1,0 +1,1 @@
+Depth Divers is currently early in development, and is in the process of moving all of its rules documentation over to a plaintext git format.
