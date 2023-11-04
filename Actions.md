@@ -8,6 +8,15 @@ Expend 1 action to make an attack with a weapon in your hand on a creature withi
 ### Drawn Strike
 Expend 1 action to [Draw](https://github.com/stellarLuminant/depth-divers/wiki/Actions#draw) a weapon, then [Strike](https://github.com/stellarLuminant/depth-divers/wiki/Actions#strike) with the weapon. This strike is made with an additional -1 penalty.
 
+### Dodge
+Expend 1 action to gain a +1 bonus to your Reflex DC until the start of your next turn. This bonus does not stack with itself.
+
+### Brace
+Expend 1 action to gain a +1 bonus to your Body DC until the start of your next turn. This bonus does not stack with itself.
+
+### Concentrate
+Expend 1 action to gain a +1 bonus to your Mind DC until the start of your next turn. This bonus does not stack with itself.
+
 ## Movement actions
 
 ### Stride
