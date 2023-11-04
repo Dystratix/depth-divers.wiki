@@ -23,3 +23,21 @@ Typically any race from any source will be fine as long as...
 * Characters die when they fall off a cliff.
 
 In controlled circumstances a player can bring a _supernatural_ race, that is a race that lacks the necessities of one or more of the above traits. However this is subject to GM approval and in the interest of keeping the spirit of the game, it's **not recommended**.
+
+# Background (WIP)
+
+Backgrounds serve to present a number of character prompts that fit within the world of Depth Divers, which may include social features.
+
+# Ability Scores (WIP)
+
+Your character has scores for six different ability types: Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma. Each of these scores represent a modifier that you add to rolls related to that ability type.
+
+When building a new character, you start with a standard array of the following scores [+2, +1, 0, 0, -1, -1]. To use the array, you assign each of the scores to a different ability type, not mixing any of the values.
+
+Details on ASIs, or Ability Score Increases, are currently WIP.
+
+# Skill Expertise (WIP)
+
+Expertise is a separate modifier usually added on top of ability scores to represent a specialization of knowledge/experience in a particular task. At level 1, you can allocate a standard array of [+2, +1, +1, +1] into any skills of your choice. Skills without any allocation default to a modifier of +0. You also gain one additional allocation of a skill for every point of Intelligence score that you have, which can be done both on character creation as well as every level up.
+
+A skill list, as well as details on skill expertise increases, are currently WIP.
