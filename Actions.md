@@ -6,7 +6,7 @@ List of actions that can be performed by any character.
 Expend 1 action to make an attack with a weapon on a creature within its attack range. You gain a stacking -2 penalty in Multiple-Attack-Penalty (MAP) after each Strike, which resets at the start of your turn. This penalty applies to any action classified as an 'Attack'.
 
 ### Drawn Strike
-Expend 1 action to draw a weapon from your inventory into your hand, then [Strike](https://github.com/stellarLuminant/depth-divers/wiki/Actions#strike) with the weapon. This strike is made with an additional -1 penalty.
+Expend 1 action to [Draw](https://github.com/stellarLuminant/depth-divers/wiki/Actions#draw) a weapon, then [Strike](https://github.com/stellarLuminant/depth-divers/wiki/Actions#strike) with the weapon. This strike is made with an additional -1 penalty.
 
 ## Movement actions
 
