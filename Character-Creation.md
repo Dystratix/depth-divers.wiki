@@ -41,3 +41,7 @@ Details on ASIs, or Ability Score Increases, are currently WIP.
 Expertise is a separate modifier usually added on top of ability scores to represent a specialization of knowledge/experience in a particular task. At level 1, you can allocate a standard array of [+2, +1, +1, +1] into any skills of your choice. Skills without any allocation default to a modifier of +0. You also gain one additional allocation of a skill for every point of Intelligence score that you have, which can be done both on character creation as well as every level up.
 
 A skill list, as well as details on skill expertise increases, are currently WIP.
+
+# Class (WIP)
+
+A class is a major specialization that represents your characters greater skillset and identity in the adventuring world. This is a complex topic that will likely receive its own page.
